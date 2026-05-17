@@ -1,0 +1,7 @@
+data/raw/
+models_saved/
+__pycache__/
+*.joblib
+*.pyc
+.ipynb_checkpoints/
+reports/figures/
